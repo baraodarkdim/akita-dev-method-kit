@@ -1,6 +1,6 @@
 ---
 name: akita-dev-method
-description: Use this skill for software development tasks when the user wants an engineering-rigorous AI workflow: clear acceptance criteria, explicit risk analysis, incremental implementation, mandatory validation (lint/test/build), and critical review before merge. Trigger on requests like "programar com IA no estilo Akita", "fazer com rigor", "plano + riscos + implementação + validação", refactors with high regression risk, and production-facing changes.
+description: "Use this skill for software development tasks when the user wants an engineering-rigorous AI workflow: clear acceptance criteria, explicit risk analysis, incremental implementation, mandatory validation (lint/test/build), and critical review before merge. Trigger on requests like 'programar com IA no estilo Akita', 'fazer com rigor', 'plano + riscos + implementação + validação', refactors with high regression risk, and production-facing changes."
 ---
 
 # Akita Dev Method
