@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: "Akita Dev Method"
+  description: "IA com rigor: plano, validação e review."
+  default_prompt: "Use o método Akita para executar esta tarefa com plano, riscos, implementação incremental, validação e revisão crítica."
